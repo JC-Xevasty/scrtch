@@ -8,7 +8,7 @@ import Modal from "../../../components/Modal";
 import FieldLabel from "../../../components/FieldLabel";
 import TextInput from "../../../components/TextInput";
 
-import LinksItem from "./LinkItem";
+import LinkItem from "./LinkItem";
 
 import type { LinkItemUpdate, Link, LinkItemType, LinkCreate, LinkUpdate, LinkDelete } from "../../../types";
 
@@ -344,8 +344,8 @@ const LinksManager = () => {
                     )}
                     {linkItems.map((link, index) => {
                         return (
-                            <div key={link.id} className="select-none">
-                                <LinksItem
+                            <div key={link.id} className="link-item select-none">
+                                <LinkItem
                                     index={index}
                                     handleItemClick={() => handleItemClick(link)}
                                     handleItemOptionsClick={(e) => handleItemOptionsClick(e, link)}

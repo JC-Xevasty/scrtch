@@ -32,10 +32,10 @@ const LinksItem = ({
 
                 {item_type === "link" && (
                     <>
-                        <span className="truncate flex-1 min-w-20">{title}</span>
+                        <span className="link-title truncate flex-1 min-w-20">{title}</span>
 
                         {active && (
-                            <span className="text-foreground-secondary truncate flex-[0_1_auto] min-w-0">{href}</span>
+                            <span className="link-url text-foreground-secondary truncate flex-[0_1_auto] min-w-0">{href}</span>
                         )}
                     </>
                 )}
