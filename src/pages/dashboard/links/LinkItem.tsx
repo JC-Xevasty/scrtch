@@ -34,9 +34,14 @@ const LinksItem = ({
                     <>
                         <span className="link-title truncate flex-1 min-w-20">{title}</span>
 
-                        {active && (
-                            <span className="link-url text-foreground-secondary truncate flex-[0_1_auto] min-w-0">{href}</span>
-                        )}
+                        <span
+                            className={
+                                "link-url text-foreground-secondary truncate flex-[0_1_auto] min-w-0 " +
+                                (active ? "block" : "hidden")
+                            }
+                        >
+                            {href}
+                        </span>
                     </>
                 )}
             </div>
