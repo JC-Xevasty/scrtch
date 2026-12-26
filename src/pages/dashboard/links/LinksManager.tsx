@@ -336,7 +336,7 @@ const LinksManager = () => {
                     <p className="text-center">Failed to load folders and links: {error.message}</p>
                 </div>
             ) : (
-                <>
+                <div id="links-container">
                     {linkItems.length === 0 && (
                         <div className="text-center text-foreground-muted text-sm font-semibold select-none">
                             No items
@@ -465,7 +465,7 @@ const LinksManager = () => {
                             </p>
                         )}
                     </Modal>
-                </>
+                </div>
             )}
         </div>
     );
