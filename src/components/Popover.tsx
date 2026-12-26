@@ -147,7 +147,7 @@ const Popover = ({
     }, [onClose]);
 
     return createPortal(
-        <div className="relative z-10">
+        <div id="popover-container" className="relative z-10">
             <div className="fixed top-0 left-0 w-svw h-svh" onClick={onClose} />
             <div ref={popoverRef} style={{ ...style }}>
                 {children}
